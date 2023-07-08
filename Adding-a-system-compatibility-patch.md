@@ -1,0 +1,1 @@
+Want travelling parties to work in another system? Follow the guide below and use examples from https://github.com/watem/parties-dnd5e
